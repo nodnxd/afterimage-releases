@@ -1,0 +1,16 @@
+{
+  "version": "2.9.28",
+  "mac": {
+    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.9.28/AFTERIMAGE_mac_2.9.28.zip",
+    "sha256": "9b5b842955bf192bac4ee009315669ff23ed78d059af86a99297f57c015b6c6c"
+  },
+  "win": {
+    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.9.28/AFTERIMAGE_win_2.9.28.zip",
+    "sha256": "bcfad41ce05f4743df98db3074642dea288f9835bb7f32316ad7843471bad49b"
+  },
+  "notes": {
+    "en": "First release. Meters, 25 visuals, desktop mode, DAW docking on Mac and Windows.",
+    "ko": "첫 출시. 미터, 비주얼 25종, 바탕화면 모드, 맥·윈도우 DAW 붙이기.",
+    "ja": "初リリース。メーター、25種のビジュアル、デスクトップモード、Mac・WindowsでDAWに付ける。"
+  }
+}
