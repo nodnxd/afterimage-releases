@@ -1,16 +1,27 @@
 {
-  "version": "2.10.0",
+  "version": "2.10.1",
   "mac": {
-    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.0/AFTERIMAGE_mac_2.10.0.zip",
-    "sha256": "d71c3337f594ea8ddf3549c0c5161f62b805129e0899a18dbef6317b58d2bd78"
+    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_mac_2.10.1.zip",
+    "sha256": "67d32b2b890f6bb79b2de9a34d4a724ce87d86d083d6bcd12681ab38c6a22a86"
   },
   "win": {
-    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.0/AFTERIMAGE_win_2.10.0.zip",
-    "sha256": "53d9fe71c8b3af49f6953cb44df3ebbfae03cc9fa558b8f4ee2917d55b240274"
+    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_win_2.10.1.zip",
+    "sha256": "0906df3cf17bc4c2f64aec11b17ccf154850c2496b0c7ad6ce0575c23c87bf38"
   },
   "notes": {
-    "en": "Stereo: new PAN MAP (where each sound sits, left-right by frequency) with Glow, Dots, Orbs and Ribbons; BANDS gets a glow, width outlines and calmer auto zoom. Tray: pick the Desktop Mode screen, hide desktop meters. ALL SETTINGS on meter cards.",
-    "ko": "스테레오: 새 팬 지도(주파수별로 소리가 놓인 자리) — GLOW·점·구슬·리본, BANDS에 빛 번짐·폭 윤곽선·차분한 자동 확대. 트레이: 바탕화면 모드 화면 고르기, 바탕화면 미터 숨기기. 미터 설정 카드에 전체 설정.",
-    "ja": "ステレオ:新しいパンマップ(周波数ごとの音の位置)— GLOW・点・玉・リボン、BANDSにグロー・幅の輪郭線・落ち着いた自動ズーム。トレイ:デスクトップモードの画面選択、デスクトップのメーターを隠す。設定カードに「すべての設定」。"
+    "en": "AFTERIMAGE Send plug-in now updates from inside the app. New one-file installers: Mac .pkg with VST3, AU and AAX (Pro Tools), Windows setup with VST3.",
+    "ko": "AFTERIMAGE Send 플러그인도 앱 안에서 업데이트돼요. 설치 파일 하나로 다 깔려요: 맥 .pkg(VST3·AU·AAX Pro Tools), 윈도우 setup(VST3).",
+    "ja": "AFTERIMAGE Sendプラグインもアプリ内で更新できます。インストーラー1つで入ります:Mac .pkg(VST3・AU・AAX Pro Tools)、Windows setup(VST3)。"
+  },
+  "send": {
+    "version": "1.4.0",
+    "mac": {
+      "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_mac_2.10.1.pkg",
+      "sha256": "a6d957e03e0c0d61da65d95e03e71d36cb984bdff14cc5b23291d0c0b4e9cbe1"
+    },
+    "win": {
+      "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_win_setup_2.10.1.exe",
+      "sha256": "fe6d0fe360f473530f99b78b442d6ec7293c6bc16246d62e54a6d4667e215357"
+    }
   }
 }
