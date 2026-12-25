@@ -1,27 +1,27 @@
 {
-  "version": "2.10.1",
+  "version": "2.11.0",
   "mac": {
-    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_mac_2.10.1.zip",
-    "sha256": "67d32b2b890f6bb79b2de9a34d4a724ce87d86d083d6bcd12681ab38c6a22a86"
+    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.11.0/AFTERIMAGE_mac_2.11.0.zip",
+    "sha256": "11925722161d2ea3f1ebc1d07c67eb66614ecd0cc4b8b3016213a1ca6f448ad5"
   },
   "win": {
-    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_win_2.10.1.zip",
-    "sha256": "0906df3cf17bc4c2f64aec11b17ccf154850c2496b0c7ad6ce0575c23c87bf38"
+    "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.11.0/AFTERIMAGE_win_2.11.0.zip",
+    "sha256": "7377ced12887a7019f380dd0757296677f815152ee675a77d5b7c75151dd919f"
   },
   "notes": {
-    "en": "AFTERIMAGE Send plug-in now updates from inside the app. New one-file installers: Mac .pkg with VST3, AU and AAX (Pro Tools), Windows setup with VST3.",
-    "ko": "AFTERIMAGE Send 플러그인도 앱 안에서 업데이트돼요. 설치 파일 하나로 다 깔려요: 맥 .pkg(VST3·AU·AAX Pro Tools), 윈도우 setup(VST3).",
-    "ja": "AFTERIMAGE Sendプラグインもアプリ内で更新できます。インストーラー1つで入ります:Mac .pkg(VST3・AU・AAX Pro Tools)、Windows setup(VST3)。"
+    "en": "Desktop Mode: new LIGHT TREE style, STARFIELD and NEBULA scenes, album cover colors, sharpness setting, quick settings button. 10 new Custom patterns. Window positions are kept after a restart. Sound reconnects by itself.",
+    "ko": "바탕화면 모드: 새 스타일 '빛의 나무', 별 항해·성운 장면, 앨범 커버 색, 선명도 설정, 빠른 조절 버튼. Custom 무늬 10개 추가. 다시 켜도 창 위치 유지. 소리가 끊기면 알아서 다시 연결.",
+    "ja": "デスクトップモード: 新スタイル「光の木」、星の航海・星雲シーン、アルバムカバーの色、シャープさ設定、クイック設定ボタン。Customの模様を10個追加。再起動後もウィンドウ位置を保持。音が切れても自動で再接続。"
   },
   "send": {
     "version": "1.4.0",
     "mac": {
-      "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_mac_2.10.1.pkg",
-      "sha256": "a6d957e03e0c0d61da65d95e03e71d36cb984bdff14cc5b23291d0c0b4e9cbe1"
+      "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.11.0/AFTERIMAGE_mac_2.11.0.pkg",
+      "sha256": "fb52d97650a9a820d7d0a76700a6dcb0ac3c775ae4c311460544b4904752a8ab"
     },
     "win": {
-      "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.10.1/AFTERIMAGE_win_setup_2.10.1.exe",
-      "sha256": "fe6d0fe360f473530f99b78b442d6ec7293c6bc16246d62e54a6d4667e215357"
+      "url": "https://github.com/nodnxd/afterimage-releases/releases/download/v2.11.0/AFTERIMAGE_win_setup_2.11.0.exe",
+      "sha256": "722282fff1f54bad727d4c5ed0982cba06b6c1c433185b03053f9e1c139f8227"
     }
   }
 }
